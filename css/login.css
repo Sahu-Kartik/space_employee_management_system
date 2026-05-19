@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+   .input-icon-group {
+        position: relative;
+        align-items: center;
+       
+    }
+    .input-icon-group input[type="password"],
+    .input-icon-group input[type="text"],
+    .input-icon-group input[type="submit"] {
+        padding-left: 35px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        outline: none;
+    }
+
+    .input-icon {
+        position: absolute;
+        left: 15px;
+        color: #888;
+        font-size: 16px;
+        pointer-events: none;
+        margin-right: 6px;
+    }
+.main-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    background-image: radial-gradient(circle at top right, rgba(0, 150, 70, 0.3) 0%, rgba(0, 0, 0, 1) 60%);
+}
+
+input[type=submit] {
+  width: 80%;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #00b050;
+  height: 40px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.65);
+    color: white;
+    width: 90%;
+    max-width: 400px;
+    min-width: 280px;
+    height: fit-content;
+    padding: 40px 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 150, 70, 0.5);
+    box-shadow: 0 4px 16px rgba(0, 255, 100, 0.1);
+}
+
+input {
+    width: 80%;
+    height: 30px;
+    margin: 15px 0;
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 10px 10px 10px 35px;
+    border: 1px solid #00b050;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 5px;
+}
+#image.inline{
+        border: 1px solid black;
+        height:30px;
+        width: 100px;
+        color: black;
+        text-align: center;
+    }
+
+ .no-style {
+    all: unset;      /* Resets all inherited and applied styles */
+    cursor: pointer; /* You may need to manually reset some properties like cursor */
+}  
